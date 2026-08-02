@@ -1,5 +1,4 @@
 import { Users, UserCheck, Banknote, LogOut } from "lucide-react";
-import Badge from "../ui/badge/Badge";
 
 export default function DailyVisitorMetrics() {
   return (

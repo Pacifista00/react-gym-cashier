@@ -5,7 +5,6 @@ import {
   TableHeader,
   TableRow,
 } from "../ui/table";
-import Badge from "../ui/badge/Badge";
 
 // Define the TypeScript interface for the table rows
 interface Product {
@@ -72,7 +71,7 @@ export default function NewestCheckin() {
           </h3>
         </div>
 
-        
+
       </div>
       <div className="max-w-full overflow-x-auto">
         <Table>
@@ -129,10 +128,10 @@ export default function NewestCheckin() {
                 <TableCell className="py-3 text-gray-500 text-theme-sm dark:text-gray-400">
                   {product.gender}
                 </TableCell>
-                 <TableCell className="py-3 text-gray-500 text-theme-sm dark:text-gray-400">
+                <TableCell className="py-3 text-gray-500 text-theme-sm dark:text-gray-400">
                   {product.date}
                 </TableCell>
-               
+
               </TableRow>
             ))}
           </TableBody>

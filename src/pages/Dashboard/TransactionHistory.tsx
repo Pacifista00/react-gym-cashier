@@ -1,12 +1,8 @@
-import PageBreadcrumb from "../../components/common/PageBreadCrumb";
+
 import ComponentCard from "../../components/common/ComponentCard";
 import PageMeta from "../../components/common/PageMeta";
-import DailyVisitorTable from "../../components/tables/BasicTables/DailyVisitorTable";
-import DailyVisitorMetrics from "../../components/ecommerce/DailyVisitorMetrics";
 import Button from "../../components/ui/button/Button";
-import { Barcode, Download, Plus, Search, User2 } from "lucide-react";
-import ProductStockTable from "../../components/tables/BasicTables/ProductStockTable";
-import SellingHistoryTable from "../../components/tables/BasicTables/SellingHistoryTable";
+import { Download, Search, User2 } from "lucide-react";
 import TransactionHistoryTable from "../../components/tables/BasicTables/TransactionHistoryTable";
 
 export default function TransactionHistoryPage() {

@@ -2,7 +2,6 @@ import PageBreadcrumb from "../../components/common/PageBreadCrumb";
 import ComponentCard from "../../components/common/ComponentCard";
 import PageMeta from "../../components/common/PageMeta";
 import DailyVisitorTable from "../../components/tables/BasicTables/DailyVisitorTable";
-import DashboardMetrics from "../../components/ecommerce/DashboardMetrics";
 import DailyVisitorMetrics from "../../components/ecommerce/DailyVisitorMetrics";
 import { Download, Search, User2 } from "lucide-react";
 import Button from "../../components/ui/button/Button";

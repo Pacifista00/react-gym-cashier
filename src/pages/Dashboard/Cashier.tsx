@@ -1,8 +1,4 @@
 import {
-    ScanLine,
-    LogIn,
-    LogOut,
-    Users,
     Barcode,
     Plus
 } from "lucide-react";

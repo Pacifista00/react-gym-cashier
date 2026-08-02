@@ -14,7 +14,7 @@ import PageBreadcrumb from "../../components/common/PageBreadCrumb";
 import PageMeta from "../../components/common/PageMeta";
 
 export default function VisitorPage() {
-    const [logo, setLogo] = useState(null);
+    const [logo] = useState(null);
     const [background, setBackground] = useState(
         "/images/cards/cardbg.jpg"
     );

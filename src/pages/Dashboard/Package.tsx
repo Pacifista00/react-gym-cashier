@@ -1,14 +1,7 @@
 import {
-    ScanLine,
-    LogIn,
-    LogOut,
-    Users,
-    Barcode,
     Plus
 } from "lucide-react";
 import Button from "../../components/ui/button/Button";
-import ProductList from "../../components/product/ProductList";
-import CartFloatingButton from "../../components/product/CartFloatingButton";
 import PackageList from "../../components/product/PackageList";
 
 export default function PackagePage() {

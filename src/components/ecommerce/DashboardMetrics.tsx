@@ -1,5 +1,4 @@
 import { Users, UserCheck, Banknote } from "lucide-react";
-import Badge from "../ui/badge/Badge";
 
 export default function DashboardMetrics() {
   return (

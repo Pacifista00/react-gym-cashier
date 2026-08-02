@@ -1,12 +1,9 @@
 import {
-    ScanLine,
     LogIn,
     LogOut,
     Users,
 } from "lucide-react";
 import Button from "../../components/ui/button/Button";
-import Label from "../../components/form/Label";
-import Input from "../../components/form/input/InputField";
 import CameraScanner from "../../components/form/form-elements/CameraScanner";
 
 export default function ScanMemberPage() {

@@ -17,7 +17,6 @@ import FormElements from "./pages/Forms/FormElements";
 import Blank from "./pages/Blank";
 import AppLayout from "./layout/AppLayout";
 import { ScrollToTop } from "./components/common/ScrollToTop";
-import Home from "./pages/Dashboard/Home";
 import Dashboard from "./pages/Dashboard/Dashboard";
 import ScanMemberPage from "./pages/Dashboard/ScanMember";
 import CashierPage from "./pages/Dashboard/Cashier";

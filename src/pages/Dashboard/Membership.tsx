@@ -1,10 +1,8 @@
-import PageBreadcrumb from "../../components/common/PageBreadCrumb";
+
 import ComponentCard from "../../components/common/ComponentCard";
 import PageMeta from "../../components/common/PageMeta";
-import DailyVisitorTable from "../../components/tables/BasicTables/DailyVisitorTable";
-import DailyVisitorMetrics from "../../components/ecommerce/DailyVisitorMetrics";
 import Button from "../../components/ui/button/Button";
-import { Barcode, Download, Plus, Search, User2 } from "lucide-react";
+import { Download, Plus, Search, User2 } from "lucide-react";
 import MembershipTable from "../../components/tables/BasicTables/MembershipTable";
 
 export default function MembershipPage() {
